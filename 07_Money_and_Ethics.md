@@ -193,6 +193,8 @@ Let's talk about something you'd rather avoid.
 
 Not "rich" by your comparison group (your friends, your city, your social media feed). Rich by actual global standards.
 
+I know rent is high. I know inflation hurts. I know you don't feel rich. But looked at from the perspective of human history or global poverty, you have safety nets and calories kings would have killed for.
+
 If you're reading this book (which costs money, requires leisure time, assumes literacy and internet access), you're probably in the **global top 10%** of wealth.
 
 Most humans—billions of them—live on less than $10/day. You spent more than that on coffee this week.

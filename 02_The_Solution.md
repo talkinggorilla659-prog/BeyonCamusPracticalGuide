@@ -25,6 +25,62 @@ Think of it like this:
 
 You're already doing the work of meaning-making. This framework just helps you do it more deliberately and effectively.
 
+### 2.1a Meet Two People: Same Sunday Night, Different Lives
+
+Let me show you what this looks like in practice.
+
+**The Drifter:**
+
+Marcus is 34. Sunday evening, 8pm. He's scrolling his phone on the couch, feeling that familiar dread.
+
+Tomorrow he'll go to his marketing job—his third in four years. It pays well. He tells himself he'll quit soon, maybe start that business, or go back to school, or... something. But he's been saying that for years.
+
+His girlfriend of eight months just texted asking if they should move in together. He doesn't know. He liked her a lot at first, but now... he's not sure. He wasn't sure about the last relationship either. Or the one before that.
+
+He has hobbies—photography, guitar, rock climbing—but he hasn't done any in months. They felt meaningful once. Now they feel like chores. He keeps starting things and stopping them.
+
+If you asked Marcus "What do you value? Who are you?" he'd struggle to answer. "I'm someone who... I think people should be good to each other? I value freedom, I guess? I don't want to be tied down to anything I might regret."
+
+**The Architect:**
+
+Elena is 36. Sunday evening, 8pm. She's reviewing her lesson plans for the week, sipping tea.
+
+She teaches at a community college—not prestigious, definitely not lucrative. She left a corporate training job five years ago to do this. Took a 40% pay cut. Doesn't regret it.
+
+Tomorrow she'll teach her developmental English class—students who tested below college level, many first-generation, most working full-time while in school. It's hard. Some students fail. But when one succeeds, writes their first real essay, gets accepted to a four-year school—she feels it. That's why she does this.
+
+Her partner of six years is in the next room. They've talked about marriage. Not in a rush, but they're building something. They've weathered hard times together—her father's death, his job loss. The relationship has roots.
+
+She runs a writing workshop for immigrant women every other Saturday. Volunteers. Been doing it three years. The women keep coming back, trust her, share their stories.
+
+If you asked Elena "What do you value? Who are you?" she'd answer immediately: "I'm a teacher. I help people who've been told they can't learn discover they can. I'm a partner. I'm part of my neighborhood's community. These aren't just what I do—they're who I am."
+
+**What's the difference?**
+
+Same Sunday night feeling. Same meaningless universe. Same mortality ahead.
+
+But Marcus feels empty. Elena feels engaged.
+
+**Why?**
+
+Marcus is a **drifter**. He tries things without committing. Relationships, jobs, hobbies—he samples them, keeps his options open, never fully invests. He thinks this is freedom. Actually, it's paralysis. He hasn't *constituted* himself as anything. He's a collection of half-choices and abandoned starts.
+
+Elena is an **architect**. She's made deliberate choices and bound herself to them. Teacher. Partner. Community member. These aren't roles she's performing—they're practical identities she's building through her actions. Each choice reinforces who she is. Each day deepens the identity.
+
+**This is self-constitution in action.**
+
+Marcus hasn't constituted himself. He's kept himself in potential, waiting for the perfect choice. He's free—but that freedom is empty because he's never *used* it to build anything.
+
+Elena has constituted herself through choices. She's less "free" than Marcus (she can't casually quit teaching, can't just leave her partner, has obligations). But her constraints are chosen. They give her life shape, meaning, direction.
+
+**Here's what pragmatic existentialism shows**: Marcus is suffering not because the universe is meaningless, but because he's refusing to build meaning. He's waiting to discover the "right" path, the perfect choice, the cosmic validation. It doesn't exist. You have to build it.
+
+Elena isn't happier because she found cosmic meaning. She's flourishing because she's *constituted herself* through deliberate, sustained commitments. She's built an identity that engages her capacities, connects her to others, and holds together under scrutiny.
+
+Same universe. Same groundlessness. Different choices about how to live in it.
+
+**This is what the framework teaches: how to be Elena, not Marcus.**
+
 ### 2.2 Three Big Ideas
 
 The framework rests on three interconnected principles. Master these and you have everything you need:
@@ -57,7 +113,7 @@ Consider two examples:
 - Her choices, values, and daily actions all align
 - She can sustain this long-term through the support of her values
 
-**Incoherent identity**: David says he's "someone who values family above all else," but he:
+**Incoherent identity**: Michael says he's "someone who values family above all else," but he:
 - Works 80 hours/week at job he hates
 - Misses his kids' school events regularly
 - Spends weekends recovering from work stress alone
@@ -66,7 +122,7 @@ Consider two examples:
 - He experiences constant guilt, resentment, and feeling of inauthenticity
 - This is unsustainable—eventually something breaks (health, marriage, mental health)
 
-**The difference**: Sara's practical identity is coherent. David's is incoherent. The incoherence produces psychological suffering independent of external circumstances.
+**The difference**: Sara's practical identity is coherent. Michael's is incoherent. The incoherence produces psychological suffering independent of external circumstances.
 
 Some ways of being hang together; others fall apart. This gives us traction without needing cosmic foundations. You don't need God to tell you that coherence is better than incoherence—you feel it in your lived experience.
 
@@ -79,6 +135,28 @@ Your choices aren't isolated decisions—they're identity-building acts. Each ti
 - You're creating the self you'll be living as tomorrow
 
 This is both terrifying (you're responsible for who you become) and liberating (you're not stuck being who you've been).
+
+#### **Why This Completes What Camus Started**
+
+Remember from the introduction: Camus diagnosed the problem perfectly. We're meaning-seeking beings in a meaningless universe. But he couldn't show HOW to build values without foundations.
+
+**Here's the connection he missed:**
+
+When Camus said "humans can't stop seeking meaning," he was describing something structural, not just psychological. You're not seeking meaning the way you might seek a lost key. You're seeking it the way lungs seek oxygen—it's what you DO when you're a rational being who deliberates and acts.
+
+Every time you face a choice—what job to take, who to love, how to spend Sunday—you're asking: "What reasons do I have for action? What should matter to me?"
+
+**That's meaning-seeking.** And it requires something specific: practical identities that make certain things count as reasons.
+
+When Elena constitutes herself as "teacher," suddenly her students' progress matters. It's not just a fact—it's a REASON to work late, to care, to keep showing up. When Marcus refuses to constitute himself as anything, nothing can be a reason. Everything's equally arbitrary.
+
+**So here's what Camus was describing without realizing it**: He was describing self-constituting agency. The "meaning-seeking" he identified isn't some extra thing humans do. It IS the process of building practical identities, making choices, becoming someone through your actions.
+
+Camus described WHAT we experience. Self-constitution theory describes HOW the machinery works.
+
+You're not seeking meaning "out there" in the cosmos (Camus was right—it's not there). You're *generating* meaning through the act of constituting yourself. Every choice about who to become, what to commit to, which identities to adopt—that's meaning-making in action.
+
+**This is why the framework works**: It's not adding something new to Camus's insights. It's making explicit the structure his phenomenology always implied. When you understand that meaning-seeking = self-constitution, you can see how to do it deliberately instead of drifting like Marcus.
 
 #### **Big Idea #2: You're Not Alone (Social Constitution)**
 
@@ -477,7 +555,7 @@ Once you're genuinely participating in practices:
 5. **You have something to transmit to others** (not just consuming)
 6. **You have meaning that's tested and refined across generations** (not making it up alone)
 
-This is why practices are central to pragmatic existentialism. They solve the bootstrapping problem:
+This is why practices are central to pragmatic existentialism. They address the bootstrapping problem:
 - You don't invent values from nothing (practices provide them)
 - But you're not passively receiving cosmic truth (you adapt and refine)
 - You're participating in something larger than yourself (social constitution)

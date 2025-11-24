@@ -36,92 +36,47 @@ You have more freedom than any human in history. You can be anything, live anywh
 
 And you're drowning.
 
-#### The Four Revolutions That Destroyed Meaning
+#### Your Great-Grandmother vs. You: Why Everything Changed
 
-Four massive historical shifts—each one a genuine liberation—collectively shattered the structures that used to provide meaning automatically. You inherited the freedom without the replacement.
+Your great-great-grandmother didn't need this book. You do. Here's why:
 
-**Revolution 1: The Scientific Revolution (We're Not the Center of Anything)**
+**Her morning:**
+- Woke before dawn to tend chickens
+- Knew exactly who she was: daughter, wife, mother (identity given, not chosen)
+- Went to church with everyone she'd ever known
+- Died in the same bed her mother died in
 
-Your great-great-grandmother believed:
-- The Earth was the center of God's creation
-- Humans were made in God's image, distinct from animals
-- The universe was young, purposeful, divinely ordered
-- Natural disasters and disease were divine judgment or tests of faith
-- Her prayers could actually change outcomes
+**Your morning:**
+- Wake and immediately check notifications to see who you should be today
+- Scroll phone to figure out what to care about
+- Have 847 Facebook friends but feel lonely constantly
+- Live in a city where you know two neighbors' names
 
-You believe:
-- The Earth is a medium-sized rock orbiting an average star in one galaxy among billions
-- Humans are evolved primates, differing from other animals only by degree
-- The universe is 13.8 billion years old, vast beyond comprehension, governed by indifferent physical laws
-- Natural disasters and disease are just physics and biology—no moral meaning
-- Prayer doesn't cure cancer, prevent earthquakes, or stop wars
+**What changed?** Four revolutions—each one a liberation—collectively destroyed the structures that used to generate meaning automatically:
 
-This is **cosmological demotion on a scale hard to fully grasp.** You went from the center of cosmic drama to an accidental arrangement of matter briefly conscious before recycling back into stardust.
+**1. Science replaced cosmic significance with cosmic indifference**
+- She believed: Earth is center of God's creation, humans are divinely made, prayers change outcomes
+- You know: We're primates on a medium-sized rock in one galaxy among billions, governed by indifferent physical laws
+- **The cost**: You can't un-know this, even when you wish you could. The cognitive dissonance is exhausting.
 
-And here's the thing: you can't un-know this. Even if you want to believe in divine purpose, you know what science has revealed. The cognitive dissonance is exhausting.
+**2. Market economy dissolved stable community**
+- She lived: Surrounded by extended family, lifelong neighbors, trusted tradespeople, weekly church
+- You live: Alone (or with one person) in apartment, moved 3 years ago for job, family scattered across time zones
+- **The cost**: You're mobile and free—but rootless and lonely. And meaning requires specific others who share practices over time.
 
-**Revolution 2: The Economic Revolution (Your Community Exploded)**
+**3. Pluralism fragmented certainty**
+- She had: Cognitive security. Her beliefs were simply "the truth." Apostasy was unthinkable.
+- You have: Epistemic vertigo. You've met Muslims kinder than Christians, atheists with more integrity than clergy, dozens of contradictory worldviews that all work for someone.
+- **The cost**: You're free to believe anything, which makes it harder to believe anything deeply. The internet shows you the best arguments for every position and the counter-arguments to everything you hold.
 
-Your great-great-grandmother lived in a web of relationships:
-- Extended family within walking distance
-- Neighbors she'd known her entire life
-- A church community she saw weekly
-- Tradespeople she trusted (butcher, baker, blacksmith)
-- Shared festivals, rituals, and rhythms that structured the year
+**4. Technology destroyed attention**
+- She had: Seasonal rhythms, community rituals, boredom that allowed reflection, undivided presence with others
+- You have: Constant emails, algorithmic rituals, infinite stimulation, absent presence (physically with people while texting someone else)
+- **The cost**: You can't maintain sustained attention, sit with difficult emotions, or tolerate silence—precisely what meaning-making requires.
 
-Her meaning came from **knowing her place in a stable social order.** She was part of something larger than herself—not abstractly, but concretely. Mrs. Henderson down the lane. Old Thomas who fixed the wagon. Father Murphy who baptized all her children.
+**The brutal result**: She had certainty without freedom. You have freedom without certainty. And freedom without guidance produces not liberation but paralysis.
 
-You live alone (or with one other person) in an apartment in a city where you know maybe two of your neighbors' names. You moved here three years ago for a job. Your family is scattered across two time zones. Your friends are mostly from college or work—connections that will dissolve when you change jobs.
-
-You have 847 Facebook friends and feel lonely constantly.
-
-**The market economy liberated you from feudal constraints.** You're not stuck being a peasant because your father was a peasant. You can move for better opportunities. You can choose your career, your partner, your life.
-
-But the cost: **the dissolution of stable community.** You're free to be anything, which means you're not definitively anything. And meaning can't be built alone. You need others. Not "others in general"—specific others who share practices and commitments over time.
-
-You don't have that. The market made you mobile. Mobility made you rootless. Rootlessness made you lonely. And loneliness makes meaning impossible to sustain.
-
-**Revolution 3: The Pluralist Revolution (Every Answer Is Available, So No Answer Is Certain)**
-
-Your great-great-grandmother was taught Christianity (or Judaism, or Islam, or Hinduism). She met people who believed the same thing. If she encountered other faiths, they were foreign, distant, obviously wrong.
-
-She had **cognitive security.** Her beliefs were simply "the truth." Doubt was rare. Apostasy was unthinkable.
-
-You grew up with:
-- A Muslim roommate in college who was kinder than most Christians you knew
-- A Buddhist coworker who found peace through meditation
-- An atheist friend whose moral integrity put your church's scandals to shame
-- A Hindu neighbor whose family rituals seemed as meaningful as anything you'd experienced
-
-You've been exposed to dozens of worldviews, each one internally coherent, each one producing good people and bad people. You've seen that **every tradition claims absolute truth, and they contradict each other.**
-
-This produces what philosopher Charles Taylor calls "the fragilization of belief." You can't just accept what you were taught. You know it's one option among many. You have to choose—but on what basis?
-
-The internet made this worse. You can read the best arguments for every position. You know the counter-arguments to everything you believe. You're aware of your own cognitive biases, confirmation bias, the limits of your knowledge.
-
-Result: **epistemic vertigo.** Nothing is certain. Everything is contestable. You're free to believe anything, which somehow makes it harder to believe anything deeply.
-
-**Revolution 4: The Technological Revolution (Faster, Shallower, Lonelier)**
-
-Your great-great-grandmother's life had:
-- **Seasonal rhythms**: Planting, harvest, winter rest. Her body and work were synchronized with nature.
-- **Rituals marking transitions**: Baptisms, confirmations, weddings, funerals. Community celebrated and mourned together.
-- **Boredom**: Long stretches of repetitive work. Time for mind-wandering, reflection, contemplation.
-- **Presence**: When with people, she was WITH them. No phones. No notifications. Attention was undivided.
-
-Your life has:
-- **Constant acceleration**: Work emails at 11pm. Productivity optimization. Side hustles. No rest.
-- **Algorithmic rituals**: Birthday notifications from Facebook. Anniversary reminders from Google. Individualized, digital, isolated.
-- **Infinite stimulation**: Never bored, never not entertained. Podcast, audiobook, Twitter, Netflix. No space for thought.
-- **Absent presence**: Physically with people while texting someone else. Dinner table scrolling. Perpetual distraction.
-
-**Technology didn't just change your tools—it changed your consciousness.** You can't maintain sustained attention. You can't sit with difficult emotions. You can't tolerate silence.
-
-And meaning requires exactly what technology destroys: **sustained attention, difficult emotions, and contemplative silence.**
-
-You're too distracted to build a self. Too busy to maintain deep relationships. Too entertained to face the hard questions.
-
-#### The Result: A Meaning Crisis Unprecedented in Human History
+#### A Meaning Crisis Unprecedented in Human History
 
 Put it all together:
 
@@ -252,10 +207,12 @@ This is what philosophers call the "ethical bootstrapping problem." Once you've 
 
 ...what's left? How do you justify any values at all?
 
-**This is the problem that defeats absurdism.** Camus diagnosed it brilliantly but couldn't solve it. He wanted to prescribe values (revolt, solidarity, reject murder) but couldn't justify them from his starting premise (the universe is meaningless). His ethical leap was unjustified.
+**Camus diagnosed this perfectly but lacked the structural tools to show HOW values emerge without foundations.** He knew we should "revolt" against meaninglessness, that solidarity matters, that we need ethical limits. His instincts were right. But he couldn't explain WHY these follow from his diagnosis, or HOW they're possible without sneaking in the transcendent foundations he rejected.
 
-Most philosophies fail here. They either:
-1. Sneak in foundations they claimed to reject (Camus with revolt)
+This book completes what Camus started by providing those tools.
+
+Most other philosophies fail here too. They either:
+1. Sneak in foundations they claimed to reject (like Camus with "revolt")
 2. Embrace relativism (anything goes—no basis for critique)
 3. Fall into nihilism (nothing matters—psychologically impossible)
 4. Return to religion (give up on solving the problem philosophically)

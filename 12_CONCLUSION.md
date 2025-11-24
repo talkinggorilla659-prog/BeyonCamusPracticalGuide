@@ -356,6 +356,8 @@ That's the moment. That's where it starts.
 
 **Choose well.**
 
+And next Sunday night, when you lie on that couch, the dread might still be there. But it will be different. It won't be the dread of the void. It will be the fatigue of a builder who has spent the week laying bricks for a house they actually want to live in. That is a good tired. That is a life lived.
+
 ---
 
 ## Further Reading

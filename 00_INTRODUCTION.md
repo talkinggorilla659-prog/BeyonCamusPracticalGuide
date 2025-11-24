@@ -42,15 +42,21 @@ You can say "nothing matters" all you want, but you don't live that way. You can
 
 So you're stuck. You can't honestly believe in cosmic meaning. But you can't honestly live as if nothing matters. You're trapped between a comfortable lie and an unlivable truth.
 
-## The Third Option
+## What If Camus Was Right—But Incomplete?
 
-This book offers something different. Not a comfortable lie. Not an unlivable truth. Something harder and more honest than both:
+A philosopher named Albert Camus diagnosed exactly what you're experiencing: we're meaning-seeking creatures in a meaningless universe. That collision—between our need for purpose and the universe's silence—he called "the absurd."
 
-**Meaning isn't found, and it isn't fake. It's built.**
+**He was right about the problem.** You are meaning-seeking. The universe doesn't care. This tension is real and permanent.
 
-There is no cosmic plan. The universe doesn't care about you. Your life has no pre-given significance. These things are true, and we're not going to pretend otherwise.
+But Camus couldn't show HOW to build values without cosmic foundations. He knew we should "revolt" against meaninglessness, that solidarity with others matters, that we need limits. But he couldn't explain WHY these follow from his diagnosis, or HOW they're possible without smuggling in the very transcendent meaning he rejected.
 
-But here's what's also true: you can deliberately build a meaningful life anyway. Not by discovering hidden cosmic purpose. Not by pretending the groundlessness doesn't exist. But by carefully, intelligently, honestly constructing meaning despite the void.
+This book completes what Camus started. We're not rejecting his insights—we're developing them using tools he didn't have.
+
+**The core insight**: Meaning isn't found, and it isn't fake. It's built.
+
+There is no cosmic plan. The universe doesn't care about you. Your life has no pre-given significance. Camus was right about all of this, and we're not going to pretend otherwise.
+
+But here's what Camus intuited but couldn't fully articulate: you can deliberately build a meaningful life anyway. Not by discovering hidden cosmic purpose. Not by pretending the groundlessness doesn't exist. But by carefully, intelligently, honestly constructing meaning despite the void.
 
 You can build coherent identity through your choices. You can participate in practices that matter. You can form relationships that constitute real meaning. You can live ethically without God. You can face suffering without false comfort. You can die without panic.
 
